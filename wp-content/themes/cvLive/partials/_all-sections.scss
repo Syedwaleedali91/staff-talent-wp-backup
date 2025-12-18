@@ -1,0 +1,1289 @@
+// findJobsSec STYLING START
+.findJobsSec {
+    position: relative;
+    padding: 90px 0px;
+
+    .findJobsContent {
+
+        h5 {
+            margin-bottom: 6rem;
+            color: #727272;
+            font-size: 16rem;
+            font-weight: 400;
+            text-transform: uppercase;
+            text-align: center;
+        }
+
+        h3 {
+            margin-bottom: 18rem;
+            color: #000000;
+            font-weight: 700;
+            font-size: 30rem;
+            text-align: center;
+        }
+
+        ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+
+            li {
+                display: flex;
+                align-items: center;
+                gap: 6rem;
+                padding-bottom: 12rem;
+                background: #1e9db8;
+                padding: 0px;
+                width: 22%;
+                font-size: 22px;
+                font-weight: 600;
+                color: #fff;
+                justify-content: center;
+                padding: 15px 0px;
+                border-radius: 10px;
+
+                p {
+                    margin-bottom: 0rem;
+                    color: #000000;
+                    font-weight: 400;
+                    font-size: 16rem;
+                }
+
+                &:nth-last-child(1) {
+                    padding-bottom: 0rem;
+                }
+            }
+        }
+    }
+
+    .findJobsSecImage {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        img {
+            width: 70%;
+            height: auto;
+        }
+    }
+}
+
+// needHelpSec STYLING START
+.needHelpSec {
+    position: relative;
+    padding: 60rem 0rem;
+    display: none;
+
+    .headContent {
+        position: relative;
+        text-align: center;
+        margin-bottom: 28rem;
+
+        h3 {
+            margin-bottom: 0;
+            color: $theme-black;
+            font-weight: 700;
+            font-size: 30rem;
+        }
+    }
+
+    .needHelpContentBox {
+
+        a {
+            position: relative;
+            display: block;
+            width: 100%;
+            height: auto;
+            overflow: hidden;
+            background: #fff2ed;
+            border: 1rem solid transparent;
+            padding: 24rem;
+            border-radius: 4rem;
+            text-decoration: none;
+            transition: 0.15s all ease-in-out;
+
+            &:hover {
+                border-color: $theme-primary;
+
+                h3 {
+                    text-decoration: underline;
+                }
+            }
+
+            .iconWrap {
+                position: relative;
+                width: 64rem;
+                height: 64rem;
+                margin-bottom: 22rem;
+
+                svg {
+                    width: 100%;
+                    height: 100%;
+                }
+            }
+
+            h3 {
+                margin-bottom: 8rem;
+                color: $theme-black;
+                font-size: 22rem;
+                font-weight: 500;
+            }
+
+            p {
+                margin-bottom: 0rem;
+                color: $theme-black;
+                font-size: 16rem;
+                font-weight: 500;
+            }
+        }
+    }
+}
+
+// clientsLogoSec STYLING START
+.clientsLogoSec {
+    padding: 30rem 0;
+
+    .clientsLogoSecSlider {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+
+        .logo {
+
+            img {
+                width: 100%;
+                height: auto;
+                // aspect-ratio: 1/1;
+                object-fit: contain;
+            }
+        }
+    }
+
+    h3 {
+        margin-bottom: 30rem;
+        color: $theme-black;
+        text-align: center;
+        font-weight: 700;
+        font-size: 30rem;
+    }
+
+    .logos-wrap {
+        display: flex;
+        gap: 3rem;
+        flex-wrap: wrap;
+
+        .logo {
+            flex: 1;
+            height: auto;
+            padding: 35rem;
+            max-height: 160rem;
+            border-radius: 4rem;
+            background-color: rgb(255 57 0 / 5%);
+
+            img {
+                width: 100%;
+                height: 100%;
+                object-fit: contain;
+            }
+        }
+    }
+}
+
+// successStorySec STYLING START
+.successStorySec {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: $theme-white;
+    padding: 80rem 0;
+    background-image: url("images/reedVideoSecBg.png");
+
+    .successStorySecContent {
+        position: relative;
+        width: 100%;
+        max-width: 445rem;
+        height: auto;
+        margin: 0 auto;
+        padding-left: 100rem;
+
+        h3 {
+            margin-bottom: 12rem;
+            color: $theme-white;
+            font-size: 20rem;
+            font-weight: 700;
+        }
+
+        p {
+            margin-bottom: 30rem;
+            color: $theme-white;
+            font-size: 16rem;
+            font-weight: 500;
+        }
+    }
+}
+
+
+// trialFormSec STYLING START
+.trialFormSec {
+    position: relative;
+    background: $theme-white;
+    padding: 40rem 0rem;
+
+    .trialFormSecContent {
+
+        h5 {
+            margin-bottom: 6rem;
+            color: #727272;
+            font-size: 16rem;
+            font-weight: 400;
+            text-transform: uppercase;
+        }
+
+        h3 {
+            margin-bottom: 6rem;
+            color: #000000;
+            font-weight: 700;
+            font-size: 30rem;
+        }
+
+        p {
+            margin-bottom: 18rem;
+            color: #000000;
+            font-weight: 400;
+            font-size: 16rem;
+        }
+
+        ul {
+            margin: 0;
+            padding: 0 0 0 15rem;
+            list-style: none;
+
+            li {
+                display: flex;
+                align-items: center;
+                gap: 6rem;
+                padding-bottom: 18rem;
+
+                p {
+                    margin-bottom: 0;
+                    color: #000000;
+                    font-weight: 400;
+                    font-size: 16rem;
+                }
+            }
+        }
+    }
+
+    .trialFormBox {
+        position: relative;
+        background-color: #ffffff;
+        border: 1rem solid #dcdcdc;
+        width: 100%;
+        height: auto;
+        border-radius: 8rem;
+        padding: 22rem;
+        box-shadow: 0rem 10rem 20rem 0rem rgba(0, 0, 0, 0.2);
+
+        .trialFormBoxNote {
+            position: relative;
+            display: flex;
+            align-items: center;
+            gap: 6rem;
+            margin-bottom: 15rem;
+            background: #ffe8e8;
+            border-radius: 4rem;
+            padding: 4rem 15rem;
+
+            img {
+                width: 16rem;
+                height: 16rem;
+            }
+
+            p {
+                color: #ff1200;
+                font-size: 14rem;
+                font-weight: 400;
+            }
+        }
+
+        form {
+
+            .inputWrap {
+                position: relative;
+                width: 100%;
+                margin-bottom: 15rem;
+
+                label {
+                    display: block;
+                    margin-bottom: 4rem;
+                    color: #000000;
+                    font-weight: 600;
+                    font-size: 12rem;
+                    opacity: 0.5;
+                }
+
+                input,
+                select,
+                textarea {
+                    display: block;
+                    opacity: 0.3;
+                    width: 100%;
+                    background: #e5e5e5;
+                    padding: 6rem 15rem;
+                    border: none;
+                    outline: none;
+                    border: 1rem solid #b3b3b3;
+                    /* border-bottom: 1rem solid transparent; */
+                    /* border-left: 1rem solid transparent; */
+                    /* border-right: 1rem solid transparent; */
+                    border-radius: 4rem;
+                    color: #000000;
+                    font-weight: 400;
+                    font-size: 14rem;
+                    transition: 0.4s;
+                    cursor: no-drop;
+
+                    // &:hover {
+                    //     border-color: #ffccbd;
+                    // }
+
+                    // &:focus {
+                    //     border-color: #0000FF;
+                    // }
+                }
+            }
+
+            .checkBoxWrap {
+                position: relative;
+                display: flex;
+                align-items: center;
+                gap: 8rem;
+                margin-bottom: 15rem;
+
+                p {
+                    margin-bottom: 0rem;
+                    color: #000000;
+                    font-weight: 400;
+                    font-size: 16rem;
+
+                    a {
+                        text-decoration: underline !important;
+                    }
+                }
+            }
+        }
+    }
+
+    .trialFormSecimg img {
+        width: 90%;
+    }
+
+    .trialFormSecimg {
+        text-align: end;
+    }
+}
+
+
+
+.counter-sec {
+    background: #1d9cb8;
+    padding: 20px 0px;
+
+    .counter-wrp {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        position: relative;
+
+        .dd {
+            font-size: 40px;
+            font-weight: 700;
+            font-family: "RedHat", sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+        }
+
+        p {
+            font-family: "RedHat", sans-serif;
+            font-size: 20px;
+            font-weight: 500;
+            text-transform: uppercase;
+            text-align: center;
+            line-height: 40px;
+            color: #fff;
+        }
+    }
+
+
+}
+
+// latestArticleSec STYLING START
+.latestArticleSec {
+    position: relative;
+    padding: 60rem 0rem 0rem;
+    display: none;
+
+    .headContent {
+        position: relative;
+        text-align: center;
+        margin-bottom: 28rem;
+
+        h3 {
+            margin-bottom: 8rem;
+            color: $theme-black;
+            font-weight: 700;
+            font-size: 30rem;
+        }
+
+        p {
+            margin-bottom: 0;
+            color: #727272;
+            font-weight: 400;
+            font-size: 16rem;
+        }
+    }
+
+    .articleContentBox {
+        position: relative;
+        width: 100%;
+        overflow: hidden;
+        border-radius: 6rem;
+        border: 1rem solid #e4e6ea;
+
+        &:hover {
+
+            .imgWrap {
+
+                &::before {
+                    transform: scale(1.2);
+                }
+            }
+        }
+
+        .imgWrap {
+            position: relative;
+            overflow: hidden;
+
+            &::before {
+                position: absolute;
+                content: "";
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: rgba(0, 0, 0, 0.3);
+                border-radius: 30rem;
+                transform: scale(0);
+                transition: 0.5s;
+            }
+
+            img {
+                width: 100%;
+                height: auto;
+            }
+        }
+
+        .contentBox {
+            position: relative;
+            padding: 18rem;
+
+            ul {
+                display: flex;
+                align-items: center;
+                gap: 18rem;
+
+                li {
+                    display: flex;
+                    align-items: center;
+                    gap: 6rem;
+
+                    p {
+                        margin-bottom: 0rem;
+                        color: #727272;
+                        font-weight: 500;
+                        font-size: 14rem;
+                    }
+                }
+            }
+        }
+
+        h3 {
+            transition: all 0.4s;
+
+            &:hover {
+
+                a {
+                    color: $theme-primary;
+                    text-decoration: underline;
+                }
+            }
+
+            a {
+                display: block;
+                margin: 10rem 0rem;
+                color: $theme-black;
+                font-weight: 600;
+                font-size: 18rem;
+                line-height: 1.5;
+                transition: all 0.4s;
+            }
+        }
+
+        .bottomContent {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            a {
+                display: flex;
+                align-items: center;
+                gap: 4rem;
+                color: $theme-black;
+                font-weight: 500;
+                font-size: 16rem;
+                text-decoration: none;
+
+                &:hover {
+                    text-decoration: underline;
+                }
+            }
+
+            .socialPlatform {
+                display: flex;
+                align-items: center;
+                gap: 1rem;
+
+                span {
+                    margin-bottom: 0;
+                    color: #727272;
+                    font-weight: 500;
+                    font-size: 16rem;
+                }
+
+                p {
+                    margin-bottom: 0;
+                    color: $theme-black;
+                    font-weight: 500;
+                    font-size: 18rem;
+                }
+            }
+        }
+    }
+}
+
+
+// howItsWorkSec
+.howItsWorkSec {
+    position: relative;
+    overflow-x: hidden;
+    padding: 40rem 0rem 60rem;
+
+    .arrowImage {
+        position: absolute;
+        top: 20rem;
+        right: -40rem;
+        z-index: -1;
+
+        img {
+            width: 450rem;
+            height: auto;
+            animation: up-down 2s ease-in-out infinite alternate-reverse both;
+
+            @keyframes up-down {
+                0% {
+                    transform: translateY(10px);
+                }
+
+                100% {
+                    transform: translateY(-10px);
+                }
+            }
+        }
+    }
+
+    .headContent {
+        position: relative;
+        text-align: center;
+        margin-bottom: 28rem;
+
+        h3 {
+            margin-bottom: 8rem;
+            color: $theme-black;
+            font-weight: 700;
+            font-size: 30rem;
+        }
+
+        p {
+            margin-bottom: 0;
+            color: #727272;
+            font-weight: 400;
+            font-size: 16rem;
+        }
+    }
+
+    .howItsWorkContentBox {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 22rem;
+        padding: 70rem 20rem 40rem;
+        box-shadow: 0rem 5rem 10rem 0rem rgba(0, 0, 0, 0.08);
+        background-color: $theme-white;
+        border-radius: 8rem;
+        transition: 0.4s;
+        overflow: hidden;
+
+        span {
+            position: absolute;
+            top: 0;
+            left: 0;
+            font-size: 16rem;
+            font-weight: 600;
+            color: $theme-white;
+            padding: 10rem 12rem 15rem 10rem;
+            background-color: $theme-primary;
+            border-radius: 0 0 100% 0;
+            width: 90rem;
+        }
+
+        .imgWrap {
+            position: relative;
+            transition: 0.4s;
+
+            &::before {
+                content: "";
+                position: absolute;
+                top: -38rem;
+                left: -20rem;
+                width: 85rem;
+                height: 85rem;
+                background: $theme-secondary;
+                border-radius: 31% 69% 70% 30%/76% 52% 48% 24%;
+                z-index: -1;
+            }
+
+            img {
+                width: 55rem;
+                height: auto;
+            }
+        }
+
+        &:hover {
+            box-shadow: 0rem 10rem 20rem 0rem rgba(0, 0, 0, 0.2);
+
+            .imgWrap {
+                transform: rotateY(180deg);
+            }
+        }
+
+        h3 {
+            margin-bottom: 0rem;
+            color: $theme-black;
+            font-weight: 500;
+            font-size: 22rem;
+            text-align: center;
+        }
+    }
+}
+
+// cvRegisterSec STYLING START
+.cvRegisterSec {
+    position: relative;
+    margin: 80rem 0rem 40rem;
+
+    .cvRegisterContentBox {
+        position: relative;
+        display: flex;
+        align-items: center;
+        background: #b2dde7;
+        padding: 22rem;
+        border-radius: 4rem;
+        gap: 22rem;
+
+        .vectorImgae {
+            position: absolute;
+            top: 0;
+            right: 0px;
+            left: auto;
+            z-index: 1;
+
+            img {
+                width: 100%;
+                max-width: 300rem;
+                height: auto;
+            }
+        }
+
+        .leftContent {
+            flex: 0 0 50%;
+            max-width: 50%;
+
+            h3 {
+                margin-bottom: 12rem;
+                color: #000000;
+                font-weight: 700;
+                font-size: 30rem;
+            }
+
+            p {
+                margin-bottom: 0;
+                color: #000000;
+                font-weight: 400;
+                font-size: 16rem;
+            }
+        }
+
+        .rightContent {
+            position: relative;
+            flex: 0 0 25%;
+            max-width: 25%;
+        }
+    }
+}
+
+
+// jobSearchAppSec STYLING START
+.jobSearchAppSec {
+    position: relative;
+    padding: 60rem 0rem;
+    background: #f1f1f1;
+
+    &::before {
+        position: absolute;
+        content: "";
+        top: 0;
+        left: 0;
+        height: 6%;
+        border-right: 99.3vw solid transparent;
+        border-top: 82vh solid #1e9db8;
+    }
+
+    .jobSearchAppSecContent {
+        position: relative;
+        // text-align: center;
+        // margin-bottom: 28rem;
+
+        h3 {
+            margin-bottom: 8rem;
+            color: $theme-white;
+            font-weight: 700;
+            font-size: 30rem;
+        }
+
+        p {
+            margin-bottom: 0;
+            color: $theme-white;
+            font-weight: 400;
+            font-size: 16rem;
+        }
+    }
+
+    .jobSearchAppSecImg {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: auto;
+
+        img {
+            width: 609rem;
+            max-width: 100%;
+            height: auto;
+        }
+    }
+
+    // .jobSearchAppSecContent {
+
+    //     h3 {
+    //         margin-bottom: 8rem;
+    //         color: $theme-black;
+    //         font-weight: 700;
+    //         font-size: 30rem;
+    //     }
+
+    //     p {
+    //         display: block;
+    //         max-width: max-content;
+    //         margin-bottom: 28rem;
+    //         padding-bottom: 28rem;
+    //         color: $theme-black;
+    //         font-weight: 400;
+    //         font-size: 16rem;
+    //         border-bottom: 1rem solid #e4e6ea;
+    //     }
+
+    //     ul {
+    //         margin: 0;
+    //         padding: 0;
+    //         list-style: none;
+    //         display: flex;
+    //         align-items: center;
+    //         gap: 8rem;
+
+    //         li {
+
+    //             img {
+    //                 width: 160rem;
+    //                 height: auto;
+    //             }
+    //         }
+    //     }
+    // }
+}
+
+
+// termOfUse STYLING START
+.termOfUse {
+    position: relative;
+    padding: 60rem 0rem 0rem;
+
+    .lastUpdate {
+        margin-bottom: 8rem;
+        color: #B82300;
+        font-weight: 700;
+        font-size: 18rem;
+    }
+
+    h3 {
+        margin-bottom: 8rem;
+        color: $theme-black;
+        font-weight: 700;
+        font-size: 18rem;
+    }
+
+    p {
+        margin-bottom: 22rem;
+        color: $theme-black;
+        font-weight: 400;
+        font-size: 16rem;
+    }
+
+    ul {
+        margin: 22rem 0rem 0rem;
+        padding: 0;
+        list-style: none;
+
+        li {
+            padding-bottom: 22rem;
+
+            &:nth-last-child(1) {
+                padding-bottom: 0rem;
+            }
+        }
+    }
+}
+
+
+// privacyPolicy STYLING START
+.privacyPolicy {
+    position: relative;
+    padding: 60rem 0rem 0rem;
+
+    .lastUpdate {
+        margin-bottom: 8rem;
+        color: #B82300;
+        font-weight: 700;
+        font-size: 18rem;
+    }
+
+    h3 {
+        margin-bottom: 8rem;
+        color: $theme-black;
+        font-weight: 700;
+        font-size: 18rem;
+    }
+
+    p {
+        margin-bottom: 22rem;
+        color: $theme-black;
+        font-weight: 400;
+        font-size: 16rem;
+    }
+
+    ul {
+        margin: 22rem 0rem 0rem;
+        padding: 0;
+        list-style: none;
+
+        li {
+            padding-bottom: 22rem;
+
+            &:nth-last-child(1) {
+                padding-bottom: 0rem;
+            }
+        }
+    }
+}
+
+.ActivateTrialButn.middleOutlinedButn p {
+    display: flex;
+    align-items: center;
+}
+
+// faqSection
+.faqSection {
+    position: relative;
+    padding: 60rem 0rem 0rem;
+
+    .headContent {
+        position: relative;
+        text-align: center;
+        margin-bottom: 28rem;
+
+        h3 {
+            margin-bottom: 8rem;
+            color: #000000;
+            font-weight: 700;
+            font-size: 30rem;
+        }
+
+        p {
+            margin-bottom: 0;
+            color: #727272;
+            font-weight: 400;
+            font-size: 16rem;
+        }
+    }
+
+    .faqContentBox {
+        position: relative;
+
+        ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+
+            li {
+                position: relative;
+                margin-bottom: 18rem;
+
+                &:nth-last-child(1) {
+                    margin-bottom: 0rem;
+                }
+
+                .accordianQuestion {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    padding: 18rem;
+                    border-radius: 8rem 8rem 0rem 0rem;
+                    box-shadow: 0rem 7rem 14rem 0rem #EAEDF280;
+                    border: 1rem solid #ECF1F9;
+                    background: $theme-white;
+                    color: $theme-black;
+                    font-weight: 600;
+                    font-size: 16rem;
+                    cursor: pointer;
+                    flex: 1;
+
+                    .minusImg {
+                        flex: 0 0 40rem;
+                        max-width: 40rem;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        background: $theme-secondary;
+                        border-radius: 4rem;
+                        width: 30rem;
+                        height: 30rem;
+                    }
+
+                    .plusImg {
+                        flex: 0 0 40rem;
+                        max-width: 40rem;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        // background: linear-gradient(200deg, #ff1200 0%, #fff1ed 100%);
+                        background-color: $theme-primary;
+                        border-radius: 4rem;
+                        width: 30rem;
+                        height: 30rem;
+                    }
+                }
+
+                .accordianAnswer {
+                    padding: 18rem;
+                    border: 1rem solid $theme-primary;
+                    border-radius: 0rem 0rem 10rem 10rem;
+                    box-shadow: 0rem 7rem 14rem 0rem rgba(234, 237, 242, 0.5019607843);
+                    font-weight: 400;
+                    font-size: 16rem;
+                    color: $theme-black;
+                    background: $theme-secondary;
+                    display: none;
+                }
+            }
+        }
+    }
+}
+
+// aboutSec STYLING START
+
+.aboutSecFirst .aboutImg::before {
+    right: -31px !important;
+    left: auto ! IMPORTANT;
+}
+
+
+.aboutSec {
+    padding: 40rem 0;
+
+    .text-left {
+        h3 {
+            margin-bottom: 8rem;
+            color: #000000;
+            font-weight: 700;
+            font-size: 30rem;
+        }
+
+        p {
+            margin-bottom: 0;
+            color: #727272;
+            font-weight: 400;
+            font-size: 16rem;
+        }
+
+        a {
+            text-align: center;
+            display: inline-block;
+            color: $theme-white;
+            background-color: $theme-primary;
+            border: 2rem solid $theme-white;
+            font-size: 16rem;
+            font-weight: 500;
+            margin-top: 10rem;
+            border-radius: 4rem;
+            padding: 8rem 71.2rem;
+            text-decoration: none;
+            transition: 0.15s all ease-in-out;
+
+            &:hover {
+                transform: translateY(3rem);
+            }
+        }
+    }
+
+    .aboutImg {
+        position: relative;
+
+        &::before {
+            content: '';
+            position: absolute;
+            z-index: -1;
+            left: -31px;
+            top: -10%;
+            width: 50%;
+            height: 120%;
+            background-color: $theme-primary;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+        }
+    }
+}
+
+
+// responsive START
+@media(max-width: 991px) {
+    .howItsWorkSec {
+        .howItsWorkContentBox {
+            margin-bottom: 30rem;
+        }
+    }
+
+    .cvRegisterSec {
+
+        .cvRegisterContentBox {
+            flex-wrap: wrap;
+            align-items: flex-start;
+            justify-content: unset;
+
+            .leftContent {
+                flex: 0 0 70%;
+                max-width: 70%;
+            }
+
+            .rightContent {
+                flex: 0 0 40%;
+                max-width: 40%;
+            }
+        }
+    }
+
+    .jobSearchAppSec {
+
+        &::before {
+            height: 60%;
+            width: 100%;
+            background: $theme-primary;
+            border: none;
+        }
+
+        .row {
+            justify-content: center;
+
+            .jobSearchAppSecContent {
+                margin-bottom: 22rem;
+                text-align: center;
+            }
+        }
+    }
+}
+
+@media(max-width: 767px) {
+    .homepageBanner {
+
+        .homepageBannerContentWrapper {
+
+            .homepageBannerContent {
+                margin-bottom: 22rem;
+            }
+        }
+    }
+
+    .howItsWorkSec {
+
+        .arrowImage {
+            display: none;
+        }
+
+        .col-md-4.col-md-12.col-sm-12.col-12 {
+            margin-bottom: 18rem;
+
+            &:nth-last-child(1) {
+                margin-bottom: 0;
+            }
+        }
+    }
+
+    .trialFormSec {
+
+        .trialFormSecContent {
+            margin-bottom: 22rem;
+        }
+    }
+
+    .clientsLogoSec {
+        .logos-wrap {
+            .logo {
+                flex: 0 0 calc(50% - 1.5rem);
+            }
+        }
+    }
+
+    .findJobsSec {
+
+        .findJobsContent {
+            margin-bottom: 22rem;
+        }
+    }
+
+    // .jobSearchAppSec{
+
+    //     .jobSearchAppSecContent{
+    //         margin-bottom: 22rem;
+    //     }
+    // }
+
+    .cvRegisterSec {
+
+        .cvRegisterContentBox {
+            display: block;
+
+            .vectorImgae {
+                display: none;
+            }
+
+            .leftContent {
+                flex: 1;
+                max-width: 100%;
+                margin-bottom: 15rem;
+            }
+
+            .rightContent {
+                flex: 1;
+                max-width: 100%;
+            }
+        }
+    }
+
+    .aboutSec {
+        .aboutImg {
+            margin-top: 50rem;
+        }
+    }
+
+    .cvRegisterSec {
+        margin: 30rem 0rem 30rem;
+    }
+
+    .trialFormSec .trialFormSecimg img {
+        width: 100%;
+    }
+
+    .aboutSec .text-left {
+        padding-top: 50px;
+    }
+
+    .findJobsSec .findJobsContent ul li {
+        width: 100%;
+    }
+
+}
+
+@media(max-width: 575px) {
+    .aboutSec {
+        .aboutImg {
+            &::before {
+                right: -15px;
+            }
+        }
+    }
+}
+
+@media(max-width: 450px) {
+    // .bannerContentButns {
+    //     flex-direction: column;
+
+    //     .homepageBannerContentButn {
+    //         position: relative;
+    //         width: 100%;
+
+    //         a {
+    //             width: 100%;
+    //             max-width: 100%;
+    //             text-align: center;
+    //         }
+    //     }
+    // }
+
+    .clientsLogoSec {
+        padding: 30rem 0 60rem;
+
+        .logos-wrap {
+            .logo {
+                padding: 20rem;
+                max-height: 120rem;
+            }
+        }
+    }
+
+    .aboutSec {
+        padding: 0;
+    }
+}

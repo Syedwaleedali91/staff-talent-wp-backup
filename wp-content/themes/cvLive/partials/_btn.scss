@@ -1,0 +1,119 @@
+.primaryButn{
+
+    a{
+        display: block;
+        color: $theme-white;
+        max-width: max-content;
+        background: $theme-primary;
+        border: 2rem solid transparent;
+        font-size: 16rem;
+        font-weight: 500;
+        border-radius: 4rem;
+        padding: 13rem 45.21rem;
+        text-decoration: none;
+        color: $theme-primary;
+        background: $theme-white;
+        transition: 0.15s all ease-in-out;
+
+        &:hover{
+            color: $theme-white;
+            border-color: $theme-white;
+            background-color: rgba(46,50,55,.4);
+            transform: translateY(3rem);
+        }
+    }
+}
+
+
+.secondaryOutlinedButn{
+
+    a{
+        display: block;
+        color: $theme-white;
+        max-width: -moz-max-content;
+        max-width: max-content;
+        background-color: rgba(46,50,55,.4);  
+        border: 2rem solid $theme-white;
+        font-size: 16rem;
+        font-weight: 500;
+        border-radius: 4rem;
+        padding: 8rem 71.2rem;
+        text-decoration: none;
+        transition: 0.15s all ease-in-out;
+
+        &:hover{
+            color: $theme-primary;
+            background-color: $theme-white;
+            transform: translateY(3rem);
+        }
+    }
+}
+
+
+.middleOutlinedButn{
+
+    a{
+        display: block;
+        width: 100%;
+        text-align: center;
+        color: $theme-white;
+        background-color: $theme-primary;
+        border: 2rem solid $theme-white;
+        font-size: 16rem;
+        font-weight: 500;
+        border-radius: 4rem;
+        padding: 8rem 71.2rem;
+        text-decoration: none;
+        transition: 0.15s all ease-in-out;
+
+        &:hover{
+            transform: translateY(3rem);
+        }
+    }
+}
+
+
+
+.btn-secondry{
+    display: flex;
+
+    a{
+        display: block;
+        width: 250px;
+        text-align: center;
+        color: $theme-white;
+        background-color: $theme-primary;
+        border: 2rem solid $theme-white;
+        font-size: 16rem;
+        font-weight: 500;
+        border-radius: 4rem;
+        padding: 15px 0px;
+        text-decoration: none;
+        transition: 0.15s all ease-in-out;
+
+        &:hover{
+            transform: translateY(3rem);
+        }
+    }
+}
+
+
+input.wpcf7-submit {
+     display: block;
+        width: 250px;
+        text-align: center;
+        color: $theme-white;
+        background-color: $theme-primary;
+        border: 2rem solid $theme-white;
+        font-size: 16rem;
+        font-weight: 500;
+        border-radius: 4rem;
+        padding: 15px 0px;
+        text-decoration: none;
+        transition: 0.15s all ease-in-out;
+        cursor: pointer;
+
+        &:hover{
+            transform: translateY(3rem);
+        }
+}
